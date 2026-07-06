@@ -1,0 +1,15 @@
+{
+  "name": "glowcart-root",
+  "version": "1.0.0",
+  "description": "GlowCart Full Stack Skincare E-commerce Platform Root",
+  "scripts": {
+    "backend": "npm start --prefix backend",
+    "backend-dev": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run backend-dev\" \"npm run frontend\"",
+    "build": "npm run build --prefix frontend"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
